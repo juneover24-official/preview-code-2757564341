@@ -1,0 +1,139 @@
+{
+  "qq_number": "2757564341",
+  "group_number": "1082658999",
+  "updated_at": "2026-04-22T16:19:20.157647",
+  "skins": [
+    {
+      "name": "海盐牛奶",
+      "file": "海盐牛奶.bds",
+      "thumb": "海盐牛奶.bds_py_26_light_thumb.png",
+      "full": "海盐牛奶.bds_py_26_light.png"
+    },
+    {
+      "name": "柚见你",
+      "file": "柚见你.bds",
+      "thumb": "柚见你.bds_py_26_light_thumb.png",
+      "full": "柚见你.bds_py_26_light.png"
+    },
+    {
+      "name": "sakura",
+      "file": "sakura.bds",
+      "thumb": "sakura.bds_py_26_light_thumb.png",
+      "full": "sakura.bds_py_26_light.png"
+    },
+    {
+      "name": "小蓝喵",
+      "file": "小蓝喵.bds",
+      "thumb": "小蓝喵.bds_py_26_light_thumb.png",
+      "full": "小蓝喵.bds_py_26_light.png"
+    },
+    {
+      "name": "该处理文件了",
+      "file": "该处理文件了.bds",
+      "thumb": "该处理文件了.bds_py_26_light_thumb.png",
+      "full": "该处理文件了.bds_py_26_light.png"
+    },
+    {
+      "name": "酸奶泡芙",
+      "file": "酸奶泡芙.bds",
+      "thumb": "酸奶泡芙.bds_py_26_light_thumb.png",
+      "full": "酸奶泡芙.bds_py_26_light.png"
+    },
+    {
+      "name": "Sweet Strawberry",
+      "file": "SweetStrawberry.bds",
+      "thumb": "SweetStrawberry.bds_py_26_light_thumb.png",
+      "full": "SweetStrawberry.bds_py_26_light.png"
+    },
+    {
+      "name": "Secret love",
+      "file": "Secretlove.bds",
+      "thumb": "Secretlove.bds_py_26_light_thumb.png",
+      "full": "Secretlove.bds_py_26_light.png"
+    },
+    {
+      "name": "可爱预警",
+      "file": "可爱预警.bds",
+      "thumb": "可爱预警.bds_py_26_light_thumb.png",
+      "full": "可爱预警.bds_py_26_light.png"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "来杯奶油热可可.bds",
+      "thumb": "来杯奶油热可可.bds_py_26_light_thumb.png",
+      "full": "来杯奶油热可可.bds_py_26_light.png"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "来杯奶油热可可闷.bds",
+      "thumb": "来杯奶油热可可闷.bds_py_26_light_thumb.png",
+      "full": "来杯奶油热可可闷.bds_py_26_light.png"
+    },
+    {
+      "name": "乐妍贴纸底包1",
+      "file": "海盐牛奶.bdi",
+      "thumb": "海盐牛奶.bdi_py_26_light_thumb.png",
+      "full": "海盐牛奶.bdi_py_26_light.png"
+    },
+    {
+      "name": "乐妍贴纸底包1",
+      "file": "sakura.bdi",
+      "thumb": "sakura.bdi_py_26_light_thumb.png",
+      "full": "sakura.bdi_py_26_light.png"
+    },
+    {
+      "name": "乐妍贴纸底包1",
+      "file": "小蓝喵.bdi",
+      "thumb": "小蓝喵.bdi_py_26_light_thumb.png",
+      "full": "小蓝喵.bdi_py_26_light.png"
+    },
+    {
+      "name": "乐妍贴纸底包1",
+      "file": "Secretlove.bdi",
+      "thumb": "Secretlove.bdi_py_26_light_thumb.png",
+      "full": "Secretlove.bdi_py_26_light.png"
+    },
+    {
+      "name": "乐妍贴纸底包1",
+      "file": "柚见你.bdi",
+      "thumb": "柚见你.bdi_py_26_light_thumb.png",
+      "full": "柚见你.bdi_py_26_light.png"
+    },
+    {
+      "name": "来杯奶油热可可",
+      "file": "来杯奶油热可可.bdi",
+      "thumb": "来杯奶油热可可.bdi_py_26_light_thumb.png",
+      "full": "来杯奶油热可可.bdi_py_26_light.png"
+    },
+    {
+      "name": "该处理文件了",
+      "file": "该处理文件了.bdi",
+      "thumb": "该处理文件了.bdi_py_26_light_thumb.png",
+      "full": "该处理文件了.bdi_py_26_light.png"
+    },
+    {
+      "name": "乐妍贴纸底包1",
+      "file": "酸奶泡芙.bdi",
+      "thumb": "酸奶泡芙.bdi_py_26_light_thumb.png",
+      "full": "酸奶泡芙.bdi_py_26_light.png"
+    },
+    {
+      "name": "来杯奶油热可可",
+      "file": "来杯奶油热可可闷.bdi",
+      "thumb": "来杯奶油热可可闷.bdi_py_26_light_thumb.png",
+      "full": "来杯奶油热可可闷.bdi_py_26_light.png"
+    },
+    {
+      "name": "Sweet Strawberry",
+      "file": "SweetStrawberry.bdi",
+      "thumb": "SweetStrawberry.bdi_py_26_light_thumb.png",
+      "full": "SweetStrawberry.bdi_py_26_light.png"
+    },
+    {
+      "name": "乐妍贴纸底包1",
+      "file": "可爱预警.bdi",
+      "thumb": "可爱预警.bdi_py_26_light_thumb.png",
+      "full": "可爱预警.bdi_py_26_light.png"
+    }
+  ]
+}
