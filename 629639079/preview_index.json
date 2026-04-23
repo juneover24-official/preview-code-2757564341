@@ -1,62 +1,8 @@
 {
   "qq_number": "2757564341",
   "group_number": "629639079",
-  "updated_at": "2026-04-22T16:19:15.971064",
+  "updated_at": "2026-04-23T15:52:36.852972",
   "skins": [
-    {
-      "name": "哥特玩偶狂想",
-      "file": "哥特玩偶狂想.bds",
-      "thumb": "哥特玩偶狂想.bds_py_26_light_thumb.png",
-      "full": "哥特玩偶狂想.bds_py_26_light.png"
-    },
-    {
-      "name": "花园里的doll",
-      "file": "花园里的doll.bds",
-      "thumb": "花园里的doll.bds_py_26_light_thumb.png",
-      "full": "花园里的doll.bds_py_26_light.png"
-    },
-    {
-      "name": "绫波丽",
-      "file": "绫波丽.bds",
-      "thumb": "绫波丽.bds_py_26_light_thumb.png",
-      "full": "绫波丽.bds_py_26_light.png"
-    },
-    {
-      "name": "柑橘味的香气",
-      "file": "柑橘味的香气.bds",
-      "thumb": "柑橘味的香气.bds_py_26_light_thumb.png",
-      "full": "柑橘味的香气.bds_py_26_light.png"
-    },
-    {
-      "name": "小叽",
-      "file": "小叽.bds",
-      "thumb": "小叽.bds_py_26_light_thumb.png",
-      "full": "小叽.bds_py_26_light.png"
-    },
-    {
-      "name": "吸血姬美夕",
-      "file": "吸血姬美夕.bds",
-      "thumb": "吸血姬美夕.bds_py_26_light_thumb.png",
-      "full": "吸血姬美夕.bds_py_26_light.png"
-    },
-    {
-      "name": "蛇喰梦子",
-      "file": "蛇喰梦子.bds",
-      "thumb": "蛇喰梦子.bds_py_26_light_thumb.png",
-      "full": "蛇喰梦子.bds_py_26_light.png"
-    },
-    {
-      "name": "乐病房里祈祷的少女",
-      "file": "病房里祈祷的少女.bds",
-      "thumb": "病房里祈祷的少女.bds_py_26_light_thumb.png",
-      "full": "病房里祈祷的少女.bds_py_26_light.png"
-    },
-    {
-      "name": "圣骸",
-      "file": "圣骸.bds",
-      "thumb": "圣骸.bds_py_26_light_thumb.png",
-      "full": "圣骸.bds_py_26_light.png"
-    },
     {
       "name": "乐妍贴纸底包1",
       "file": "绫波丽.bdi",
@@ -110,6 +56,60 @@
       "file": "花园里的doll.bdi",
       "thumb": "花园里的doll.bdi_py_26_light_thumb.png",
       "full": "花园里的doll.bdi_py_26_light.png"
+    },
+    {
+      "name": "哥特玩偶狂想",
+      "file": "哥特玩偶狂想.bds",
+      "thumb": "哥特玩偶狂想.bds_py_26_light_thumb.png",
+      "full": "哥特玩偶狂想.bds_py_26_light.png"
+    },
+    {
+      "name": "花园里的doll",
+      "file": "花园里的doll.bds",
+      "thumb": "花园里的doll.bds_py_26_light_thumb.png",
+      "full": "花园里的doll.bds_py_26_light.png"
+    },
+    {
+      "name": "绫波丽",
+      "file": "绫波丽.bds",
+      "thumb": "绫波丽.bds_py_26_light_thumb.png",
+      "full": "绫波丽.bds_py_26_light.png"
+    },
+    {
+      "name": "柑橘味的香气",
+      "file": "柑橘味的香气.bds",
+      "thumb": "柑橘味的香气.bds_py_26_light_thumb.png",
+      "full": "柑橘味的香气.bds_py_26_light.png"
+    },
+    {
+      "name": "小叽",
+      "file": "小叽.bds",
+      "thumb": "小叽.bds_py_26_light_thumb.png",
+      "full": "小叽.bds_py_26_light.png"
+    },
+    {
+      "name": "吸血姬美夕",
+      "file": "吸血姬美夕.bds",
+      "thumb": "吸血姬美夕.bds_py_26_light_thumb.png",
+      "full": "吸血姬美夕.bds_py_26_light.png"
+    },
+    {
+      "name": "蛇喰梦子",
+      "file": "蛇喰梦子.bds",
+      "thumb": "蛇喰梦子.bds_py_26_light_thumb.png",
+      "full": "蛇喰梦子.bds_py_26_light.png"
+    },
+    {
+      "name": "乐病房里祈祷的少女",
+      "file": "病房里祈祷的少女.bds",
+      "thumb": "病房里祈祷的少女.bds_py_26_light_thumb.png",
+      "full": "病房里祈祷的少女.bds_py_26_light.png"
+    },
+    {
+      "name": "圣骸",
+      "file": "圣骸.bds",
+      "thumb": "圣骸.bds_py_26_light_thumb.png",
+      "full": "圣骸.bds_py_26_light.png"
     }
   ]
 }

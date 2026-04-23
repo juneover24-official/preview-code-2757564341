@@ -1,80 +1,8 @@
 {
   "qq_number": "2757564341",
   "group_number": "1090265733",
-  "updated_at": "2026-04-22T16:19:41.932463",
+  "updated_at": "2026-04-23T15:52:38.946723",
   "skins": [
-    {
-      "name": "止痛藥",
-      "file": "止痛藥.bds",
-      "thumb": "止痛藥.bds_py_26_light_thumb.png",
-      "full": "止痛藥.bds_py_26_light.png"
-    },
-    {
-      "name": "栗山未来",
-      "file": "栗山未来.bds",
-      "thumb": "栗山未来.bds_py_26_light_thumb.png",
-      "full": "栗山未来.bds_py_26_light.png"
-    },
-    {
-      "name": "画船听雨眠",
-      "file": "画船听雨眠.bds",
-      "thumb": "画船听雨眠.bds_py_26_light_thumb.png",
-      "full": "画船听雨眠.bds_py_26_light.png"
-    },
-    {
-      "name": "轻音少女",
-      "file": "轻音少女.bds",
-      "thumb": "轻音少女.bds_py_26_light_thumb.png",
-      "full": "轻音少女.bds_py_26_light.png"
-    },
-    {
-      "name": "粉蔷薇来信",
-      "file": "粉蔷薇来信.bds",
-      "thumb": "粉蔷薇来信.bds_py_26_light_thumb.png",
-      "full": "粉蔷薇来信.bds_py_26_light.png"
-    },
-    {
-      "name": "攻略失败",
-      "file": "攻略失败.bds",
-      "thumb": "攻略失败.bds_py_26_light_thumb.png",
-      "full": "攻略失败.bds_py_26_light.png"
-    },
-    {
-      "name": "我爱洗衣服",
-      "file": "我爱洗衣服.bds",
-      "thumb": "我爱洗衣服.bds_py_26_light_thumb.png",
-      "full": "我爱洗衣服.bds_py_26_light.png"
-    },
-    {
-      "name": "白蔷薇来信",
-      "file": "白蔷薇来信.bds",
-      "thumb": "白蔷薇来信.bds_py_26_light_thumb.png",
-      "full": "白蔷薇来信.bds_py_26_light.png"
-    },
-    {
-      "name": "粉色注射剂",
-      "file": "粉色注射剂.bds",
-      "thumb": "粉色注射剂.bds_py_26_light_thumb.png",
-      "full": "粉色注射剂.bds_py_26_light.png"
-    },
-    {
-      "name": "angel",
-      "file": "angel.bds",
-      "thumb": "angel.bds_py_26_light_thumb.png",
-      "full": "angel.bds_py_26_light.png"
-    },
-    {
-      "name": "夜之咏叹",
-      "file": "夜之咏叹.bds",
-      "thumb": "夜之咏叹.bds_py_26_light_thumb.png",
-      "full": "夜之咏叹.bds_py_26_light.png"
-    },
-    {
-      "name": "未来",
-      "file": "境界的彼方.bds",
-      "thumb": "境界的彼方.bds_py_26_light_thumb.png",
-      "full": "境界的彼方.bds_py_26_light.png"
-    },
     {
       "name": "乐妍贴纸底包1",
       "file": "攻略失败.bdi",
@@ -146,6 +74,78 @@
       "file": "画船听雨眠.bdi",
       "thumb": "画船听雨眠.bdi_py_26_light_thumb.png",
       "full": "画船听雨眠.bdi_py_26_light.png"
+    },
+    {
+      "name": "止痛藥",
+      "file": "止痛藥.bds",
+      "thumb": "止痛藥.bds_py_26_light_thumb.png",
+      "full": "止痛藥.bds_py_26_light.png"
+    },
+    {
+      "name": "栗山未来",
+      "file": "栗山未来.bds",
+      "thumb": "栗山未来.bds_py_26_light_thumb.png",
+      "full": "栗山未来.bds_py_26_light.png"
+    },
+    {
+      "name": "画船听雨眠",
+      "file": "画船听雨眠.bds",
+      "thumb": "画船听雨眠.bds_py_26_light_thumb.png",
+      "full": "画船听雨眠.bds_py_26_light.png"
+    },
+    {
+      "name": "轻音少女",
+      "file": "轻音少女.bds",
+      "thumb": "轻音少女.bds_py_26_light_thumb.png",
+      "full": "轻音少女.bds_py_26_light.png"
+    },
+    {
+      "name": "粉蔷薇来信",
+      "file": "粉蔷薇来信.bds",
+      "thumb": "粉蔷薇来信.bds_py_26_light_thumb.png",
+      "full": "粉蔷薇来信.bds_py_26_light.png"
+    },
+    {
+      "name": "攻略失败",
+      "file": "攻略失败.bds",
+      "thumb": "攻略失败.bds_py_26_light_thumb.png",
+      "full": "攻略失败.bds_py_26_light.png"
+    },
+    {
+      "name": "我爱洗衣服",
+      "file": "我爱洗衣服.bds",
+      "thumb": "我爱洗衣服.bds_py_26_light_thumb.png",
+      "full": "我爱洗衣服.bds_py_26_light.png"
+    },
+    {
+      "name": "白蔷薇来信",
+      "file": "白蔷薇来信.bds",
+      "thumb": "白蔷薇来信.bds_py_26_light_thumb.png",
+      "full": "白蔷薇来信.bds_py_26_light.png"
+    },
+    {
+      "name": "粉色注射剂",
+      "file": "粉色注射剂.bds",
+      "thumb": "粉色注射剂.bds_py_26_light_thumb.png",
+      "full": "粉色注射剂.bds_py_26_light.png"
+    },
+    {
+      "name": "angel",
+      "file": "angel.bds",
+      "thumb": "angel.bds_py_26_light_thumb.png",
+      "full": "angel.bds_py_26_light.png"
+    },
+    {
+      "name": "夜之咏叹",
+      "file": "夜之咏叹.bds",
+      "thumb": "夜之咏叹.bds_py_26_light_thumb.png",
+      "full": "夜之咏叹.bds_py_26_light.png"
+    },
+    {
+      "name": "未来",
+      "file": "境界的彼方.bds",
+      "thumb": "境界的彼方.bds_py_26_light_thumb.png",
+      "full": "境界的彼方.bds_py_26_light.png"
     }
   ]
 }
